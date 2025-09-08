@@ -1,0 +1,110 @@
+#home{
+    min-height: 100vh;
+    background-image: url(../Bakery-images/images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-size: 100% 100%;
+}
+/* body{
+    margin:0px;
+} */
+.home-section{
+    text-align: center;
+    padding-top: 12%;
+    color: #fff;
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    font-style: normal;
+}
+.home-section p{
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 41px;
+    font-style: normal;
+    color: white;
+}
+.family-bakery{
+    font-family: "Alegreya", serif;
+    font-size: 76px;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0%;
+}
+.welcome{
+    margin:0.5%;
+}
+.learn{
+    background-color: #8e7754;
+    padding: 1.1%;
+    border-radius: 6%;
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 0.5%;
+    padding-left: 2%;
+    padding-right: 2%;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+.contact{
+    font-size: 16px;
+    font-weight: 700;
+    border: solid white 2px;
+    padding:1%;
+    border-radius: 7%;
+    margin-left: 0.5%;
+    padding-left: 2%;
+    padding-right: 2%;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+.contact:hover{
+    background-color: white;
+    color: black;
+}
+.learn:hover{
+    background-color: white;
+    color: black;
+}
+.space{
+    margin-bottom: 3%;
+}
+.clr{
+    clear: both;
+}
+#home .nav-bar{
+    position: static;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+#home .nav-bar .logo{
+    width: 12%;
+    margin-left: 100px;
+}
+#home .nav-bar .logo img{
+    width: 100%;
+}
+#home .nav-bar .nav-links{
+    width: 30%;
+    margin-right: 80px;
+}
+#home .nav-bar .nav-links .nav-link{
+    display: inline-block;
+    margin-left: 20px;
+}
+#home .nav-bar .nav-links .nav-link a{
+    text-decoration: none;
+    color: white;
+    font-family: "Alegreya", serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+}
+#home .nav-bar .logo,#home .nav-bar .nav-links{
+    display: inline-block;
+    vertical-align: middle;
+}

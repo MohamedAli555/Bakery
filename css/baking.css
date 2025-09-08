@@ -1,0 +1,51 @@
+#baking .our-baking .baking-content{
+    text-align: center;
+    /* padding-bottom: 3%; */
+}
+#baking .our-baking .baking-content h2{
+    font-family: "Alegreya", serif;
+    font-size: 30px;
+    line-height: 41px;
+    font-weight: 400;
+    color: #303030;
+    padding-top: 3%;
+    margin-top: 0;
+}
+#baking .our-baking .baking-content p{
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #888;
+    padding-bottom: 2%;
+}
+#baking .our-baking .baking-item{
+    width: 25%;
+    float: left;
+    padding-left: 6%;
+}
+#baking .our-baking .baking-item img{
+    width: 100%;
+}
+#baking .our-baking .baking-item h3{
+    text-align: center;
+    font-family: "Alegreya", serif;
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 400;
+    color: #303030;
+}
+#baking .our-baking .baking-item p{
+    text-align: center;
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #686868;
+}
+#baking .our-baking .clr{
+    clear: both;
+}
+#baking{
+    height: 100vh;
+}
